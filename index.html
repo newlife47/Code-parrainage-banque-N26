@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parrainage pour recevoir des primes de votre Banque</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f9ff;
+      color: #333;
+    }
+    header {
+      background-color: #222222;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header img {
+      height: 60px;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+    .cta-button {
+      background: #fff;
+      color: #222222;
+      padding: 0.8rem 1.5rem;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .offers {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .step i {
+      font-size: 2rem;
+      color: #222222;
+    }
+    .faq-item {
+      background: white;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      background: #eeeeee;
+    }
+    .faq-answer {
+      display: none;
+      padding: 1rem;
+    }
+    .comments {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .comment {
+      border-bottom: 1px solid #ddd;
+      padding: 0.5rem 0;
+    }
+    .comment:last-child {
+      border-bottom: none;
+    }
+    .parrain-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+    .parrain-link button {
+      background: #222222;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    @media (min-width: 768px) {
+      .steps {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/N26_logo.svg" alt="Logo N26" height="60">
+    <h1>Parrainage pour recevoir des primes de votre Banque</h1>
+    <button class="cta-button">Je deviens filleul</button>
+  </header>
+
+  <section class="parrain-link">
+    <span>Mon code de parrainage : <strong>jeanphii9239 ou Lien de parrainage https://n26.com/r/jeanphii9239</strong></span>
+    <button onclick="copyLink()">Copier le code</button>
+  </section>
+
+  <section class="offers">
+    <h2>Offre de parrainage</h2>
+    <p>Recevez jusqu’à <strong>50€</strong> pour toute ouverture d’un compte N26 avec carte bancaire. Le parrain reçoit également une prime de <strong>50€</strong>.</p>
+  </section>
+
+  <section class="steps">
+    <div class="step">
+      <i class="fas fa-user-plus"></i>
+      <div><strong>1. Inscrivez-vous</strong><br>Créez votre compte puis copier le code de parrainage ou copier ce lien dans votre barre de recherche :https://n26.com/r/jeanphii9239</div>
+    </div>
+    <div class="step">
+      <i class="fas fa-credit-card"></i>
+      <div><strong>2. Activez votre compte</strong><br>Recevez et utilisez votre carte bancaire pour la première fois.</div>
+    </div>
+    <div class="step">
+      <i class="fas fa-gift"></i>
+      <div><strong>3. Touchez votre prime</strong><br>La prime est versée après validation des conditions de l’offre.</div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>FAQ</h2>
+    <div class="faq-item">
+      <div class="faq-question">Comment fonctionne le parrainage N26 ?</div>
+      <div class="faq-answer">Chaque parrain dispose d’un lien unique qu’il peut partager. Une fois le compte ouvert et la carte utilisée, la prime est versée.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Quel est le montant de la prime ?</div>
+      <div class="faq-answer">Le montant peut varier selon les périodes. En ce moment, la prime est de 50€ pour le filleul et pour le parrain.</div>
+    </div>
+    <a href="#">Voir les conditions générales de N26</a>
+  </section>
+
+  <section class="comments">
+    <h2>Avis de filleuls</h2>
+    <div class="comment"><strong>Élise G.</strong> : Très rapide à mettre en place, j’ai eu ma prime en une semaine.</div>
+    <div class="comment"><strong>Antoine M.</strong> : Service efficace, application mobile bien pensée !</div>
+  </section>
+
+  <script>
+    function copyLink() {
+      navigator.clipboard.writeText("https://n26.com/r/jeanphii9239").then(() => {
+        alert("Lien copié dans le presse-papier !");
+      });
+    }
+
+    const questions = document.querySelectorAll('.faq-question');
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>
